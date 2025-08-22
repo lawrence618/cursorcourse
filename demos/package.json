@@ -1,0 +1,27 @@
+{
+  "name": "protein-planner-demo",
+  "version": "1.0.0",
+  "description": "Daily protein planner using Google Gemini API",
+  "main": "protein-planner.js",
+  "type": "module",
+  "scripts": {
+    "start": "node protein-planner.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "protein",
+    "nutrition",
+    "ai",
+    "gemini",
+    "health",
+    "fitness"
+  ],
+  "author": "Demo Script",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
